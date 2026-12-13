@@ -1,0 +1,18 @@
+@"
+# Bases de datos con movimientos personales
+*.db
+
+# Compilados e instaladores
+build/
+dist/
+*.spec
+*.msi
+*.exe
+
+#Sources
+Sources/
+
+# Caché de Python
+__pycache__/
+*.py[cod]
+"@ | Set-Content -Path ".gitignore" -Encoding UTF8
