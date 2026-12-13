@@ -40,7 +40,7 @@ pip install flet flet-charts pdfplumber pandas matplotlib
 
 ### 4. Run the application
 ```powershell
-python app_finanzas_v4.py
+python app_finanzas.py
 ```
 
 On first launch, the app automatically creates `local_expenses.db` in the working directory. Open the **Data Management** tab and click **Select PDFs to Import** to load your bank statements.
@@ -48,7 +48,7 @@ On first launch, the app automatically creates `local_expenses.db` in the workin
 ### Optional: Build a standalone Windows executable
 ```powershell
 pip install pyinstaller
-flet pack app_finanzas_v4.py --name "ExpensesManager" --icon "MisGastos.ico"
+flet pack app_finanzas.py --name "ExpensesManager" --icon "MisGastos.ico"
 ```
 
 The compiled executable is generated inside the `dist/` directory.
